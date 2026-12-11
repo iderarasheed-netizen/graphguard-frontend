@@ -69,10 +69,10 @@ export default function GraphGuardPage() {
       <header className="max-w-7xl mx-auto px-6 py-5 flex flex-wrap items-center justify-between gap-4 border-b border-slate-900">
         <div>
           <h1 className="text-2xl font-bold tracking-tight">
-            Graph<span className="text-rose-500">Guard</span>
+            Ring<span className="text-rose-500">Trace</span>
           </h1>
           <p className="text-xs text-slate-400">
-            Graph-Theoretic AML Fraud Ring Detector (Tarjan SCC + Weighted PageRank + Benford χ² Test)
+            Graph-Theoretic AML Fraud Ring & Anomaly Detector (Tarjan SCC + Weighted PageRank + Benford χ² Test)
           </p>
         </div>
 
